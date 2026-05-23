@@ -1,0 +1,71 @@
+.msn{
+    border-radius: 40px; 
+    background-color: rgb(0, 187, 255);
+    text-align: center;
+    border: 2px solid red;
+}
+
+.ssk{
+    color: red;
+}
+
+.css{
+    color: green;
+}
+
+.gsk{
+    text-align: center;
+    color: green;
+    background-color: yellow;
+}
+
+.xkn{
+text-align: center;
+color: green;
+background-color: yellow;
+}
+
+.knk{
+    width: 600px;
+    height: 300px;
+}
+
+.vxg{
+    width: 1200px;
+    height: 30px;
+}
+
+.rbg{
+    width: 180px;
+    height: 40px;
+    background-color: rgb(84, 170, 246);
+}
+
+thead,
+tbody,
+tr,
+th,
+td{
+border: 2px solid black;
+border-collapse: collapse;
+}
+
+.green{
+    background-color: green;
+    color: aliceblue;
+}
+
+.siniy{
+    background-color: rgb(69, 186, 244);
+    color: aliceblue;
+}
+
+.red{
+    background-color: red;
+    color: aliceblue;
+}
+
+.black{
+    background-color: black;
+    color: aliceblue;
+}
